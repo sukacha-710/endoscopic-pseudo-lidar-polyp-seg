@@ -1,0 +1,244 @@
+{
+  "created_at": "2026-12-15T03:17:46.779540+00:00",
+  "gpu_index": 0,
+  "gpu_models": {
+    "pranet_rgb_bs1": {
+      "key": "pranet_rgb_bs1",
+      "note": "352x352, bs=1, single model (fp32)",
+      "params": 32547319,
+      "params_m": 32.5473,
+      "median_ms": 15.89,
+      "mean_ms": 15.98,
+      "iqr_ms": [
+        15.84,
+        15.99
+      ],
+      "fps": 62.95,
+      "peak_alloc_mb": 3899.8,
+      "peak_reserved_mb": 3920.0,
+      "gpu_name": "NVIDIA A100-PCIE-40GB",
+      "steady_peak_alloc_mb": 158.0,
+      "steady_peak_reserved_mb": 188.0
+    },
+    "polypdam_rgbd_bs1": {
+      "key": "polypdam_rgbd_bs1",
+      "note": "352x352, 6ch (RGB+Depth), bs=1 (fp32)",
+      "params": 470964,
+      "params_m": 0.471,
+      "median_ms": 21.19,
+      "mean_ms": 21.27,
+      "iqr_ms": [
+        21.05,
+        21.31
+      ],
+      "fps": 47.2,
+      "peak_alloc_mb": 249.0,
+      "peak_reserved_mb": 266.0,
+      "gpu_name": "NVIDIA A100-PCIE-40GB",
+      "steady_peak_alloc_mb": 36.8,
+      "steady_peak_reserved_mb": 46.0
+    },
+    "polypdam_depth_bs1": {
+      "key": "polypdam_depth_bs1",
+      "note": "352x352, 3ch (Depth-only / RGB-only), bs=1 (fp32)",
+      "params": 470640,
+      "params_m": 0.4706,
+      "median_ms": 21.24,
+      "mean_ms": 21.35,
+      "iqr_ms": [
+        21.09,
+        21.47
+      ],
+      "fps": 47.09,
+      "peak_alloc_mb": 247.5,
+      "peak_reserved_mb": 266.0,
+      "gpu_name": "NVIDIA A100-PCIE-40GB",
+      "steady_peak_alloc_mb": 35.4,
+      "steady_peak_reserved_mb": 46.0
+    },
+    "pnpp_ssg_9ch_k1": {
+      "key": "pnpp_ssg_9ch_k1",
+      "note": "Old E / Baseline E_new (9ch, 1024 pts, K=1)",
+      "params": 966850,
+      "params_m": 0.9668,
+      "median_ms": 307.01,
+      "mean_ms": 307.59,
+      "iqr_ms": [
+        306.4,
+        308.06
+      ],
+      "fps": 3.26,
+      "peak_alloc_mb": 2212.9,
+      "peak_reserved_mb": 2244.0,
+      "gpu_name": "NVIDIA A100-PCIE-40GB",
+      "steady_peak_alloc_mb": 40.0,
+      "steady_peak_reserved_mb": 70.0
+    },
+    "pnpp_ssg_12ch_k1": {
+      "key": "pnpp_ssg_12ch_k1",
+      "note": "Phase 3 Proposed 12ch (12ch, 1024 pts, K=1)",
+      "params": 966946,
+      "params_m": 0.9669,
+      "median_ms": 310.64,
+      "mean_ms": 310.75,
+      "iqr_ms": [
+        309.53,
+        311.86
+      ],
+      "fps": 3.22,
+      "peak_alloc_mb": 4178.5,
+      "peak_reserved_mb": 4188.0,
+      "gpu_name": "NVIDIA A100-PCIE-40GB",
+      "steady_peak_alloc_mb": 40.0,
+      "steady_peak_reserved_mb": 72.0
+    },
+    "pnpp_ssg_12ch_k5": {
+      "key": "pnpp_ssg_12ch_k5",
+      "note": "Phase 3 Proposed 12ch (batched K=5 TTA)",
+      "params": 966946,
+      "params_m": 0.9669,
+      "median_ms": 333.31,
+      "mean_ms": 333.49,
+      "iqr_ms": [
+        332.67,
+        334.2
+      ],
+      "fps": 3.0,
+      "peak_alloc_mb": 2374.5,
+      "peak_reserved_mb": 2456.0,
+      "gpu_name": "NVIDIA A100-PCIE-40GB",
+      "steady_peak_alloc_mb": 152.4,
+      "steady_peak_reserved_mb": 190.0
+    },
+    "pnpp_msg_15ch_k1": {
+      "key": "pnpp_msg_15ch_k1",
+      "note": "Phase 3.5 Proposed v2 (MSG+fp1, 15ch, 1024 pts, K=1)",
+      "params": 1884058,
+      "params_m": 1.8841,
+      "median_ms": 315.49,
+      "mean_ms": 316.97,
+      "iqr_ms": [
+        313.72,
+        318.67
+      ],
+      "fps": 3.17,
+      "peak_alloc_mb": 4181.2,
+      "peak_reserved_mb": 4212.0,
+      "gpu_name": "NVIDIA A100-PCIE-40GB",
+      "steady_peak_alloc_mb": 54.4,
+      "steady_peak_reserved_mb": 74.0
+    },
+    "pnpp_msg_15ch_dih8": {
+      "key": "pnpp_msg_15ch_dih8",
+      "note": "Phase 3.5 Proposed v2 (Dihedral K=8 batched, bs=8)",
+      "params": 1884058,
+      "params_m": 1.8841,
+      "median_ms": 330.21,
+      "mean_ms": 330.4,
+      "iqr_ms": [
+        329.11,
+        331.15
+      ],
+      "fps": 3.03,
+      "peak_alloc_mb": 3694.2,
+      "peak_reserved_mb": 3876.0,
+      "gpu_name": "NVIDIA A100-PCIE-40GB",
+      "steady_peak_alloc_mb": 323.0,
+      "steady_peak_reserved_mb": 418.0
+    },
+    "pnpp_msg_15ch_stage2_k6": {
+      "key": "pnpp_msg_15ch_stage2_k6",
+      "note": "Phase 4C Stage 2 Zoom Refiner (1 cluster ROI, K=6 batched)",
+      "params": 1884058,
+      "params_m": 1.8841,
+      "median_ms": 337.28,
+      "mean_ms": 337.39,
+      "iqr_ms": [
+        336.43,
+        337.91
+      ],
+      "fps": 2.96,
+      "peak_alloc_mb": 3572.6,
+      "peak_reserved_mb": 3714.0,
+      "gpu_name": "NVIDIA A100-PCIE-40GB",
+      "steady_peak_alloc_mb": 246.1,
+      "steady_peak_reserved_mb": 320.0
+    },
+    "dam_v1_vitl_fp16": {
+      "key": "dam_v1_vitl_fp16",
+      "note": "Depth Anything V1 ViT-L/14 (518x518, bs=1, fp16)",
+      "params": 335315649,
+      "params_m": 335.3156,
+      "median_ms": 30.8,
+      "mean_ms": 30.79,
+      "iqr_ms": [
+        30.59,
+        30.89
+      ],
+      "fps": 32.46,
+      "peak_alloc_mb": 2891.8,
+      "peak_reserved_mb": 2916.0,
+      "gpu_name": "NVIDIA A100-PCIE-40GB",
+      "steady_peak_alloc_mb": 919.5,
+      "steady_peak_reserved_mb": 998.0
+    }
+  },
+  "cpu_geo15_preprocessing": {
+    "kvasir_native": {
+      "desc": "n=30, native res",
+      "median_ms": 817.3,
+      "mean_ms": 1007.2,
+      "iqr_ms": [
+        798.1,
+        842.3
+      ]
+    },
+    "cvc_384x288": {
+      "desc": "n=30, 384x288",
+      "median_ms": 230.9,
+      "mean_ms": 237.3,
+      "iqr_ms": [
+        229.9,
+        232.3
+      ]
+    },
+    "etis_1225x966": {
+      "desc": "n=15, 1225x966",
+      "median_ms": 3309.7,
+      "mean_ms": 3312.3,
+      "iqr_ms": [
+        3301.1,
+        3324.6
+      ]
+    }
+  },
+  "phase5_safety_net_amortized_latency": {
+    "kvasir": {
+      "triggered_frames": 0,
+      "total_frames": 1000,
+      "trigger_rate_pct": 0.0,
+      "pranet_only_ms": 15.89,
+      "amortized_with_3d_k1_fallback_ms": 15.89,
+      "amortized_with_3d_dih8_fallback_ms": 15.89,
+      "added_overhead_dih8_ms": 0.0
+    },
+    "cvc": {
+      "triggered_frames": 23,
+      "total_frames": 612,
+      "trigger_rate_pct": 3.76,
+      "pranet_only_ms": 15.89,
+      "amortized_with_3d_k1_fallback_ms": 48.99,
+      "amortized_with_3d_dih8_fallback_ms": 49.54,
+      "added_overhead_dih8_ms": 33.65
+    },
+    "etis": {
+      "triggered_frames": 51,
+      "total_frames": 196,
+      "trigger_rate_pct": 26.02,
+      "pranet_only_ms": 15.89,
+      "amortized_with_3d_k1_fallback_ms": 1068.12,
+      "amortized_with_3d_dih8_fallback_ms": 1071.95,
+      "added_overhead_dih8_ms": 1056.06
+    }
+  }
+}

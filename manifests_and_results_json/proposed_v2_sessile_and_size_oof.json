@@ -1,0 +1,412 @@
+{
+  "cv_dir": "/home/stanaka/research_master/pseudo_lidar_v2/phase3_5/cv_runs/proposed_v2_msg_geo15_180ep",
+  "total_images": 1000,
+  "sessile_count": 196,
+  "non_sessile_count": 804,
+  "modes": {
+    "probs_k1": {
+      "nested_fold_thresholds": {
+        "0": 0.6,
+        "1": 0.65,
+        "2": 0.63,
+        "3": 0.6,
+        "4": 0.65
+      },
+      "overall_th050": {
+        "count": 1000,
+        "pooled_polyp_iou": 65.71,
+        "dice": 79.31,
+        "precision": 77.41,
+        "recall": 81.3,
+        "per_image_mean_iou": 66.77,
+        "iou_zero_count": 15
+      },
+      "overall_nested_th": {
+        "count": 1000,
+        "pooled_polyp_iou": 65.93,
+        "dice": 79.47,
+        "precision": 80.02,
+        "recall": 78.92,
+        "per_image_mean_iou": 66.82,
+        "iou_zero_count": 18
+      },
+      "sessile_th050": {
+        "count": 196,
+        "pooled_polyp_iou": 36.5,
+        "dice": 53.48,
+        "precision": 45.97,
+        "recall": 63.93,
+        "per_image_mean_iou": 40.68,
+        "iou_zero_count": 13
+      },
+      "sessile_nested_th": {
+        "count": 196,
+        "pooled_polyp_iou": 37.38,
+        "dice": 54.42,
+        "precision": 49.17,
+        "recall": 60.93,
+        "per_image_mean_iou": 41.32,
+        "iou_zero_count": 16
+      },
+      "non_sessile_th050": {
+        "count": 804,
+        "pooled_polyp_iou": 70.37,
+        "dice": 82.61,
+        "precision": 82.06,
+        "recall": 83.17,
+        "per_image_mean_iou": 73.13,
+        "iou_zero_count": 2
+      },
+      "non_sessile_nested_th": {
+        "count": 804,
+        "pooled_polyp_iou": 70.29,
+        "dice": 82.55,
+        "precision": 84.31,
+        "recall": 80.86,
+        "per_image_mean_iou": 73.03,
+        "iou_zero_count": 2
+      },
+      "size_bins_nested_th": {
+        "2_31": {
+          "count": 58,
+          "pooled_polyp_iou": 16.45,
+          "dice": 28.26,
+          "precision": 17.24,
+          "recall": 78.19,
+          "per_image_mean_iou": 30.79,
+          "iou_zero_count": 7
+        },
+        "32_63": {
+          "count": 154,
+          "pooled_polyp_iou": 45.64,
+          "dice": 62.67,
+          "precision": 52.72,
+          "recall": 77.25,
+          "per_image_mean_iou": 55.6,
+          "iou_zero_count": 6
+        },
+        "64_127": {
+          "count": 244,
+          "pooled_polyp_iou": 58.53,
+          "dice": 73.84,
+          "precision": 64.91,
+          "recall": 85.62,
+          "per_image_mean_iou": 69.44,
+          "iou_zero_count": 2
+        },
+        "128_plus": {
+          "count": 544,
+          "pooled_polyp_iou": 70.5,
+          "dice": 82.7,
+          "precision": 87.97,
+          "recall": 78.02,
+          "per_image_mean_iou": 72.66,
+          "iou_zero_count": 3
+        }
+      }
+    },
+    "probs_dihedral8": {
+      "nested_fold_thresholds": {
+        "0": 0.58,
+        "1": 0.58,
+        "2": 0.58,
+        "3": 0.58,
+        "4": 0.58
+      },
+      "overall_th050": {
+        "count": 1000,
+        "pooled_polyp_iou": 65.99,
+        "dice": 79.51,
+        "precision": 77.82,
+        "recall": 81.27,
+        "per_image_mean_iou": 67.43,
+        "iou_zero_count": 16
+      },
+      "overall_nested_th": {
+        "count": 1000,
+        "pooled_polyp_iou": 66.22,
+        "dice": 79.68,
+        "precision": 79.84,
+        "recall": 79.52,
+        "per_image_mean_iou": 67.51,
+        "iou_zero_count": 17
+      },
+      "sessile_th050": {
+        "count": 196,
+        "pooled_polyp_iou": 36.54,
+        "dice": 53.52,
+        "precision": 45.88,
+        "recall": 64.21,
+        "per_image_mean_iou": 41.79,
+        "iou_zero_count": 14
+      },
+      "sessile_nested_th": {
+        "count": 196,
+        "pooled_polyp_iou": 37.07,
+        "dice": 54.09,
+        "precision": 48.26,
+        "recall": 61.51,
+        "per_image_mean_iou": 42.07,
+        "iou_zero_count": 15
+      },
+      "non_sessile_th050": {
+        "count": 804,
+        "pooled_polyp_iou": 70.73,
+        "dice": 82.85,
+        "precision": 82.6,
+        "recall": 83.11,
+        "per_image_mean_iou": 73.68,
+        "iou_zero_count": 2
+      },
+      "non_sessile_nested_th": {
+        "count": 804,
+        "pooled_polyp_iou": 70.75,
+        "dice": 82.87,
+        "precision": 84.33,
+        "recall": 81.46,
+        "per_image_mean_iou": 73.71,
+        "iou_zero_count": 2
+      },
+      "size_bins_nested_th": {
+        "2_31": {
+          "count": 58,
+          "pooled_polyp_iou": 15.96,
+          "dice": 27.53,
+          "precision": 16.81,
+          "recall": 75.94,
+          "per_image_mean_iou": 32.27,
+          "iou_zero_count": 7
+        },
+        "32_63": {
+          "count": 154,
+          "pooled_polyp_iou": 45.4,
+          "dice": 62.44,
+          "precision": 51.69,
+          "recall": 78.85,
+          "per_image_mean_iou": 56.67,
+          "iou_zero_count": 6
+        },
+        "64_127": {
+          "count": 244,
+          "pooled_polyp_iou": 58.98,
+          "dice": 74.2,
+          "precision": 65.33,
+          "recall": 85.85,
+          "per_image_mean_iou": 70.3,
+          "iou_zero_count": 2
+        },
+        "128_plus": {
+          "count": 544,
+          "pooled_polyp_iou": 70.85,
+          "dice": 82.93,
+          "precision": 87.71,
+          "recall": 78.65,
+          "per_image_mean_iou": 73.08,
+          "iou_zero_count": 2
+        }
+      }
+    },
+    "probs_rotflip_spatial": {
+      "nested_fold_thresholds": {
+        "0": 0.57,
+        "1": 0.57,
+        "2": 0.57,
+        "3": 0.57,
+        "4": 0.57
+      },
+      "overall_th050": {
+        "count": 1000,
+        "pooled_polyp_iou": 66.73,
+        "dice": 80.05,
+        "precision": 78.53,
+        "recall": 81.63,
+        "per_image_mean_iou": 67.82,
+        "iou_zero_count": 13
+      },
+      "overall_nested_th": {
+        "count": 1000,
+        "pooled_polyp_iou": 66.9,
+        "dice": 80.17,
+        "precision": 80.7,
+        "recall": 79.65,
+        "per_image_mean_iou": 67.85,
+        "iou_zero_count": 14
+      },
+      "sessile_th050": {
+        "count": 196,
+        "pooled_polyp_iou": 38.02,
+        "dice": 55.1,
+        "precision": 47.09,
+        "recall": 66.39,
+        "per_image_mean_iou": 42.5,
+        "iou_zero_count": 10
+      },
+      "sessile_nested_th": {
+        "count": 196,
+        "pooled_polyp_iou": 38.37,
+        "dice": 55.46,
+        "precision": 49.52,
+        "recall": 63.03,
+        "per_image_mean_iou": 42.6,
+        "iou_zero_count": 11
+      },
+      "non_sessile_th050": {
+        "count": 804,
+        "pooled_polyp_iou": 71.36,
+        "dice": 83.28,
+        "precision": 83.3,
+        "recall": 83.27,
+        "per_image_mean_iou": 73.99,
+        "iou_zero_count": 3
+      },
+      "non_sessile_nested_th": {
+        "count": 804,
+        "pooled_polyp_iou": 71.32,
+        "dice": 83.26,
+        "precision": 85.17,
+        "recall": 81.44,
+        "per_image_mean_iou": 74.01,
+        "iou_zero_count": 3
+      },
+      "size_bins_nested_th": {
+        "2_31": {
+          "count": 58,
+          "pooled_polyp_iou": 16.56,
+          "dice": 28.42,
+          "precision": 17.62,
+          "recall": 73.38,
+          "per_image_mean_iou": 30.35,
+          "iou_zero_count": 4
+        },
+        "32_63": {
+          "count": 154,
+          "pooled_polyp_iou": 45.26,
+          "dice": 62.31,
+          "precision": 51.16,
+          "recall": 79.69,
+          "per_image_mean_iou": 57.05,
+          "iou_zero_count": 8
+        },
+        "64_127": {
+          "count": 244,
+          "pooled_polyp_iou": 60.09,
+          "dice": 75.07,
+          "precision": 66.64,
+          "recall": 85.95,
+          "per_image_mean_iou": 70.77,
+          "iou_zero_count": 1
+        },
+        "128_plus": {
+          "count": 544,
+          "pooled_polyp_iou": 71.42,
+          "dice": 83.32,
+          "precision": 88.43,
+          "recall": 78.78,
+          "per_image_mean_iou": 73.6,
+          "iou_zero_count": 1
+        }
+      }
+    },
+    "probs_hybrid_rf": {
+      "nested_fold_thresholds": {
+        "0": 0.55,
+        "1": 0.55,
+        "2": 0.55,
+        "3": 0.54,
+        "4": 0.55
+      },
+      "overall_th050": {
+        "count": 1000,
+        "pooled_polyp_iou": 67.18,
+        "dice": 80.37,
+        "precision": 79.07,
+        "recall": 81.7,
+        "per_image_mean_iou": 68.61,
+        "iou_zero_count": 17
+      },
+      "overall_nested_th": {
+        "count": 1000,
+        "pooled_polyp_iou": 67.31,
+        "dice": 80.46,
+        "precision": 80.55,
+        "recall": 80.38,
+        "per_image_mean_iou": 68.65,
+        "iou_zero_count": 18
+      },
+      "sessile_th050": {
+        "count": 196,
+        "pooled_polyp_iou": 37.86,
+        "dice": 54.92,
+        "precision": 47.47,
+        "recall": 65.15,
+        "per_image_mean_iou": 43.07,
+        "iou_zero_count": 14
+      },
+      "sessile_nested_th": {
+        "count": 196,
+        "pooled_polyp_iou": 38.18,
+        "dice": 55.26,
+        "precision": 49.18,
+        "recall": 63.06,
+        "per_image_mean_iou": 43.25,
+        "iou_zero_count": 15
+      },
+      "non_sessile_th050": {
+        "count": 804,
+        "pooled_polyp_iou": 71.85,
+        "dice": 83.62,
+        "precision": 83.76,
+        "recall": 83.49,
+        "per_image_mean_iou": 74.83,
+        "iou_zero_count": 3
+      },
+      "non_sessile_nested_th": {
+        "count": 804,
+        "pooled_polyp_iou": 71.84,
+        "dice": 83.61,
+        "precision": 85.03,
+        "recall": 82.24,
+        "per_image_mean_iou": 74.84,
+        "iou_zero_count": 3
+      },
+      "size_bins_nested_th": {
+        "2_31": {
+          "count": 58,
+          "pooled_polyp_iou": 16.41,
+          "dice": 28.19,
+          "precision": 17.29,
+          "recall": 76.26,
+          "per_image_mean_iou": 32.13,
+          "iou_zero_count": 7
+        },
+        "32_63": {
+          "count": 154,
+          "pooled_polyp_iou": 46.34,
+          "dice": 63.33,
+          "precision": 52.23,
+          "recall": 80.42,
+          "per_image_mean_iou": 58.5,
+          "iou_zero_count": 7
+        },
+        "64_127": {
+          "count": 244,
+          "pooled_polyp_iou": 60.13,
+          "dice": 75.1,
+          "precision": 66.24,
+          "recall": 86.7,
+          "per_image_mean_iou": 71.43,
+          "iou_zero_count": 2
+        },
+        "128_plus": {
+          "count": 544,
+          "pooled_polyp_iou": 71.92,
+          "dice": 83.67,
+          "precision": 88.32,
+          "recall": 79.48,
+          "per_image_mean_iou": 74.17,
+          "iou_zero_count": 2
+        }
+      }
+    }
+  }
+}

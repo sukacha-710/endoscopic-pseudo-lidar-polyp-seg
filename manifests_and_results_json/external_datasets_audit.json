@@ -1,0 +1,176 @@
+{
+  "etis_audit": {
+    "dataset_name": "ETIS",
+    "num_images": 196,
+    "num_masks": 196,
+    "missing_masks": [],
+    "image_extensions": [
+      ".png"
+    ],
+    "width_min_med_max": [
+      1225,
+      1225,
+      1225
+    ],
+    "height_min_med_max": [
+      966,
+      966,
+      966
+    ],
+    "polyp_area_pct_mean_med_min_max": [
+      4.53,
+      1.98,
+      0.11,
+      29.05
+    ],
+    "mean_border_removed_pct": 6.62,
+    "kvasir_stem_overlap_count": 0,
+    "kvasir_sha256_exact_overlap_count": 0,
+    "existing_kvasir_depth_npy_hits": 0,
+    "fold_distribution_if_subset": {}
+  },
+  "sessile_audit": {
+    "dataset_name": "sessile-main-Kvasir-SEG",
+    "num_images": 196,
+    "num_masks": 196,
+    "missing_masks": [],
+    "image_extensions": [
+      ".jpg"
+    ],
+    "width_min_med_max": [
+      401,
+      618,
+      1348
+    ],
+    "height_min_med_max": [
+      415,
+      530,
+      1070
+    ],
+    "polyp_area_pct_mean_med_min_max": [
+      7.7,
+      4.24,
+      0.47,
+      57.87
+    ],
+    "mean_border_removed_pct": 16.08,
+    "kvasir_stem_overlap_count": 196,
+    "kvasir_sha256_exact_overlap_count": 0,
+    "existing_kvasir_depth_npy_hits": 196,
+    "fold_distribution_if_subset": {
+      "0": 39,
+      "1": 38,
+      "2": 35,
+      "3": 42,
+      "4": 42
+    }
+  },
+  "sessile_kvasir_5fold_oof_phase3": {
+    "old_E__probs_k1": {
+      "sessile_th050": {
+        "count": 196,
+        "pooled_polyp_iou": 26.25,
+        "precision": 31.64,
+        "recall": 60.64,
+        "per_image_mean_iou": 25.6,
+        "iou_zero_count": 25
+      },
+      "non_sessile_th050": {
+        "count": 804,
+        "pooled_polyp_iou": 55.21,
+        "precision": 66.08,
+        "recall": 77.05,
+        "per_image_mean_iou": 55.97,
+        "iou_zero_count": 14
+      }
+    },
+    "baseline_E_new__probs_k1": {
+      "sessile_th050": {
+        "count": 196,
+        "pooled_polyp_iou": 26.91,
+        "precision": 33.51,
+        "recall": 57.71,
+        "per_image_mean_iou": 26.68,
+        "iou_zero_count": 30
+      },
+      "non_sessile_th050": {
+        "count": 804,
+        "pooled_polyp_iou": 58.81,
+        "precision": 70.0,
+        "recall": 78.63,
+        "per_image_mean_iou": 58.83,
+        "iou_zero_count": 15
+      }
+    },
+    "baseline_E_new__probs_k5_hybrid": {
+      "sessile_th050": {
+        "count": 196,
+        "pooled_polyp_iou": 27.51,
+        "precision": 34.92,
+        "recall": 56.46,
+        "per_image_mean_iou": 26.94,
+        "iou_zero_count": 36
+      },
+      "non_sessile_th050": {
+        "count": 804,
+        "pooled_polyp_iou": 60.3,
+        "precision": 71.99,
+        "recall": 78.77,
+        "per_image_mean_iou": 60.7,
+        "iou_zero_count": 16
+      }
+    },
+    "proposed_12ch__probs_k1": {
+      "sessile_th050": {
+        "count": 196,
+        "pooled_polyp_iou": 32.08,
+        "precision": 38.58,
+        "recall": 65.57,
+        "per_image_mean_iou": 31.21,
+        "iou_zero_count": 18
+      },
+      "non_sessile_th050": {
+        "count": 804,
+        "pooled_polyp_iou": 64.61,
+        "precision": 72.97,
+        "recall": 84.94,
+        "per_image_mean_iou": 65.81,
+        "iou_zero_count": 8
+      }
+    },
+    "proposed_12ch__probs_k5_hybrid": {
+      "sessile_th050": {
+        "count": 196,
+        "pooled_polyp_iou": 32.92,
+        "precision": 39.78,
+        "recall": 65.64,
+        "per_image_mean_iou": 32.53,
+        "iou_zero_count": 25
+      },
+      "non_sessile_th050": {
+        "count": 804,
+        "pooled_polyp_iou": 65.77,
+        "precision": 74.16,
+        "recall": 85.32,
+        "per_image_mean_iou": 67.06,
+        "iou_zero_count": 9
+      },
+      "sessile_th070": {
+        "count": 196,
+        "pooled_polyp_iou": 33.7,
+        "precision": 47.53,
+        "recall": 53.67,
+        "per_image_mean_iou": 31.92,
+        "iou_zero_count": 39
+      },
+      "non_sessile_th070": {
+        "count": 804,
+        "pooled_polyp_iou": 67.06,
+        "precision": 80.82,
+        "recall": 79.74,
+        "per_image_mean_iou": 68.29,
+        "iou_zero_count": 15
+      }
+    }
+  }
+}

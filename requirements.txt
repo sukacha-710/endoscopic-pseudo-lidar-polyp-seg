@@ -1,0 +1,9 @@
+# Verified environment (Python 3.10.12, CUDA 12.1)
+torch==2.4.1
+torchvision>=0.19.0
+numpy==2.2.6
+opencv-python>=4.8.0
+Pillow>=9.0.1
+matplotlib==3.10.9
+huggingface-hub>=0.23.0
+tqdm>=4.66.0

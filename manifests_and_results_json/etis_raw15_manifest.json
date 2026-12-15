@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-12-13T18:05:40.736971+00:00",
+  "dataset": "ETIS",
+  "num_images": 196,
+  "depth_model": "LiheYoung/depth_anything_vitl14@973948530e4e4f4afd6d1913f670d9f96071dcaa",
+  "output_npz": "/home/stanaka/research_master/pseudo_lidar_v2/phase4_prep/datasets/etis_raw15_test.npz",
+  "sha256": "a3e335cb90cddd2030ec1a477b90db5e2880940615c85cb613828a2cdc44281c",
+  "mean_border_removed_pct": 6.62,
+  "label_counts_bg_polyp": [
+    190767,
+    9937
+  ],
+  "polyp_point_fraction_pct": 4.95
+}

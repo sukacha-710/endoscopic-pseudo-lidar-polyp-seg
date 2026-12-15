@@ -1,0 +1,85 @@
+{
+  "created_at": "2026-12-13T18:48:31.157746+00:00",
+  "elapsed_seconds": 256.92,
+  "channels": [
+    "X",
+    "Y",
+    "Z",
+    "nx",
+    "ny",
+    "nz",
+    "log_var_r1",
+    "log_var_r4",
+    "signed_curv",
+    "shape_index",
+    "log_curvedness",
+    "elev_s05",
+    "elev_s15",
+    "elev_s30",
+    "elev_s45",
+    "iso_dome_s15"
+  ],
+  "fixed_split_train_only_norm_params": {
+    "log_v1_q99": 3.0372426509857178,
+    "log_v4_q99": 2.9738035202026367,
+    "signed_curv_abs_q99": 0.15367592871189117,
+    "log_curvedness_q99": 3.472956418991089,
+    "elev_s05_abs_q99": 0.17649799585342407,
+    "elev_s15_abs_q99": 0.34371647238731384,
+    "elev_s30_abs_q99": 0.49764132499694824,
+    "elev_s45_abs_q99": 0.45534956455230713,
+    "iso_dome_s15_abs_q99": 0.4912375211715698
+  },
+  "train_feature_separation": {
+    "log_var_r1": {
+      "polyp_mean": 0.0549,
+      "bg_mean": 0.0824,
+      "cohen_d": -0.1881
+    },
+    "log_var_r4": {
+      "polyp_mean": 0.1144,
+      "bg_mean": 0.1437,
+      "cohen_d": -0.1585
+    },
+    "signed_curv": {
+      "polyp_mean": 0.0528,
+      "bg_mean": -0.0208,
+      "cohen_d": 0.3975
+    },
+    "shape_index": {
+      "polyp_mean": 0.386,
+      "bg_mean": 0.0058,
+      "cohen_d": 0.8284
+    },
+    "log_curvedness": {
+      "polyp_mean": 0.4708,
+      "bg_mean": 0.4256,
+      "cohen_d": 0.239
+    },
+    "elev_s05": {
+      "polyp_mean": 0.094,
+      "bg_mean": -0.0226,
+      "cohen_d": 0.5877
+    },
+    "elev_s15": {
+      "polyp_mean": 0.1714,
+      "bg_mean": -0.0418,
+      "cohen_d": 0.8997
+    },
+    "elev_s30": {
+      "polyp_mean": 0.1967,
+      "bg_mean": -0.0486,
+      "cohen_d": 1.0061
+    },
+    "elev_s45": {
+      "polyp_mean": 0.1993,
+      "bg_mean": -0.0505,
+      "cohen_d": 0.9973
+    },
+    "iso_dome_s15": {
+      "polyp_mean": -0.0788,
+      "bg_mean": -0.1454,
+      "cohen_d": 0.4195
+    }
+  }
+}

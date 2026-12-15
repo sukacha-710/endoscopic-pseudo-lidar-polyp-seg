@@ -1,0 +1,807 @@
+{
+  "created_at": "2026-12-13T17:34:01.857926+00:00",
+  "elapsed_seconds": 1154.31,
+  "cv_dir": "/home/stanaka/research_master/pseudo_lidar_v2/phase3_5/cv_runs/proposed_v2_msg_geo15_180ep",
+  "kvasir_cv5": {
+    "probs_raw_k1": {
+      "th_050_fold_agg": {
+        "polyp_iou_mean": 0.654874,
+        "polyp_iou_std": 0.013797,
+        "polyp_precision_mean": 0.770275,
+        "polyp_precision_std": 0.01089,
+        "polyp_recall_mean": 0.814248,
+        "polyp_recall_std": 0.026032,
+        "miou_mean": 0.780771,
+        "miou_std": 0.008561,
+        "per_image_mean_polyp_iou_mean": 0.666342,
+        "per_image_mean_polyp_iou_std": 0.01485,
+        "iou_zero_sum": 17
+      },
+      "th_050_pooled_oof": {
+        "polyp_iou": 0.654892,
+        "polyp_precision": 0.769975,
+        "polyp_recall": 0.814182,
+        "background_iou": 0.906664,
+        "miou": 0.780778,
+        "per_image_mean_polyp_iou": 0.666342,
+        "per_image_iou_zero_count": 17
+      },
+      "nested_calibrated_fold_agg": {
+        "polyp_iou_mean": 0.656979,
+        "polyp_iou_std": 0.015719,
+        "polyp_precision_mean": 0.79788,
+        "polyp_precision_std": 0.015727,
+        "polyp_recall_mean": 0.788891,
+        "polyp_recall_std": 0.030838,
+        "miou_mean": 0.783952,
+        "miou_std": 0.009494,
+        "per_image_mean_polyp_iou_mean": 0.66641,
+        "per_image_mean_polyp_iou_std": 0.014594,
+        "iou_zero_sum": 17
+      },
+      "nested_calibrated_pooled_oof": {
+        "polyp_iou": 0.657057,
+        "polyp_precision": 0.797261,
+        "polyp_recall": 0.788865,
+        "background_iou": 0.91092,
+        "miou": 0.783989,
+        "per_image_mean_polyp_iou": 0.66641,
+        "per_image_iou_zero_count": 17
+      },
+      "chosen_thresholds_per_fold": [
+        0.62,
+        0.68,
+        0.65,
+        0.61,
+        0.62
+      ],
+      "global_5fold_oof_optimal_th": 0.65,
+      "global_5fold_oof_optimal_iou": 0.657768,
+      "per_fold_calibrated": [
+        {
+          "polyp_iou": 0.659452,
+          "polyp_precision": 0.795933,
+          "polyp_recall": 0.793637,
+          "background_iou": 0.911434,
+          "miou": 0.785443,
+          "per_image_mean_polyp_iou": 0.648497,
+          "per_image_iou_zero_count": 4,
+          "calibrated_threshold": 0.62,
+          "inner_4fold_iou": 0.657311
+        },
+        {
+          "polyp_iou": 0.659333,
+          "polyp_precision": 0.82129,
+          "polyp_recall": 0.769771,
+          "background_iou": 0.915448,
+          "miou": 0.787391,
+          "per_image_mean_polyp_iou": 0.668862,
+          "per_image_iou_zero_count": 3,
+          "calibrated_threshold": 0.68,
+          "inner_4fold_iou": 0.656908
+        },
+        {
+          "polyp_iou": 0.632315,
+          "polyp_precision": 0.792975,
+          "polyp_recall": 0.757337,
+          "background_iou": 0.904655,
+          "miou": 0.768485,
+          "per_image_mean_polyp_iou": 0.680548,
+          "per_image_iou_zero_count": 2,
+          "calibrated_threshold": 0.65,
+          "inner_4fold_iou": 0.664195
+        },
+        {
+          "polyp_iou": 0.67616,
+          "polyp_precision": 0.777846,
+          "polyp_recall": 0.837985,
+          "background_iou": 0.912458,
+          "miou": 0.794309,
+          "per_image_mean_polyp_iou": 0.679806,
+          "per_image_iou_zero_count": 2,
+          "calibrated_threshold": 0.61,
+          "inner_4fold_iou": 0.652895
+        },
+        {
+          "polyp_iou": 0.657637,
+          "polyp_precision": 0.801357,
+          "polyp_recall": 0.785724,
+          "background_iou": 0.910632,
+          "miou": 0.784134,
+          "per_image_mean_polyp_iou": 0.654339,
+          "per_image_iou_zero_count": 6,
+          "calibrated_threshold": 0.62,
+          "inner_4fold_iou": 0.657763
+        }
+      ]
+    },
+    "probs_k1": {
+      "th_050_fold_agg": {
+        "polyp_iou_mean": 0.657297,
+        "polyp_iou_std": 0.017881,
+        "polyp_precision_mean": 0.774127,
+        "polyp_precision_std": 0.010799,
+        "polyp_recall_mean": 0.813059,
+        "polyp_recall_std": 0.01618,
+        "miou_mean": 0.782524,
+        "miou_std": 0.011808,
+        "per_image_mean_polyp_iou_mean": 0.667729,
+        "per_image_mean_polyp_iou_std": 0.013548,
+        "iou_zero_sum": 15
+      },
+      "th_050_pooled_oof": {
+        "polyp_iou": 0.657122,
+        "polyp_precision": 0.774126,
+        "polyp_recall": 0.813003,
+        "background_iou": 0.907739,
+        "miou": 0.782431,
+        "per_image_mean_polyp_iou": 0.667729,
+        "per_image_iou_zero_count": 15
+      },
+      "nested_calibrated_fold_agg": {
+        "polyp_iou_mean": 0.659456,
+        "polyp_iou_std": 0.017861,
+        "polyp_precision_mean": 0.800317,
+        "polyp_precision_std": 0.012335,
+        "polyp_recall_mean": 0.789261,
+        "polyp_recall_std": 0.018466,
+        "miou_mean": 0.785614,
+        "miou_std": 0.011593,
+        "per_image_mean_polyp_iou_mean": 0.668188,
+        "per_image_mean_polyp_iou_std": 0.012636,
+        "iou_zero_sum": 18
+      },
+      "nested_calibrated_pooled_oof": {
+        "polyp_iou": 0.659314,
+        "polyp_precision": 0.800222,
+        "polyp_recall": 0.789219,
+        "background_iou": 0.911763,
+        "miou": 0.785538,
+        "per_image_mean_polyp_iou": 0.668188,
+        "per_image_iou_zero_count": 18
+      },
+      "chosen_thresholds_per_fold": [
+        0.6,
+        0.65,
+        0.63,
+        0.6,
+        0.65
+      ],
+      "global_5fold_oof_optimal_th": 0.65,
+      "global_5fold_oof_optimal_iou": 0.659661,
+      "per_fold_calibrated": [
+        {
+          "polyp_iou": 0.661222,
+          "polyp_precision": 0.793877,
+          "polyp_recall": 0.798269,
+          "background_iou": 0.911528,
+          "miou": 0.786375,
+          "per_image_mean_polyp_iou": 0.652136,
+          "per_image_iou_zero_count": 4,
+          "calibrated_threshold": 0.6,
+          "inner_4fold_iou": 0.659238
+        },
+        {
+          "polyp_iou": 0.66306,
+          "polyp_precision": 0.812391,
+          "polyp_recall": 0.782948,
+          "background_iou": 0.915182,
+          "miou": 0.789121,
+          "per_image_mean_polyp_iou": 0.671047,
+          "per_image_iou_zero_count": 3,
+          "calibrated_threshold": 0.65,
+          "inner_4fold_iou": 0.658831
+        },
+        {
+          "polyp_iou": 0.63199,
+          "polyp_precision": 0.78191,
+          "polyp_recall": 0.767234,
+          "background_iou": 0.903066,
+          "miou": 0.767528,
+          "per_image_mean_polyp_iou": 0.680139,
+          "per_image_iou_zero_count": 3,
+          "calibrated_threshold": 0.63,
+          "inner_4fold_iou": 0.666704
+        },
+        {
+          "polyp_iou": 0.681938,
+          "polyp_precision": 0.806027,
+          "polyp_recall": 0.815823,
+          "background_iou": 0.917402,
+          "miou": 0.79967,
+          "per_image_mean_polyp_iou": 0.679515,
+          "per_image_iou_zero_count": 2,
+          "calibrated_threshold": 0.6,
+          "inner_4fold_iou": 0.654124
+        },
+        {
+          "polyp_iou": 0.659068,
+          "polyp_precision": 0.80738,
+          "polyp_recall": 0.782031,
+          "background_iou": 0.911687,
+          "miou": 0.785378,
+          "per_image_mean_polyp_iou": 0.658102,
+          "per_image_iou_zero_count": 6,
+          "calibrated_threshold": 0.65,
+          "inner_4fold_iou": 0.659811
+        }
+      ]
+    },
+    "probs_dihedral8": {
+      "th_050_fold_agg": {
+        "polyp_iou_mean": 0.660141,
+        "polyp_iou_std": 0.020645,
+        "polyp_precision_mean": 0.778323,
+        "polyp_precision_std": 0.015381,
+        "polyp_recall_mean": 0.812743,
+        "polyp_recall_std": 0.016768,
+        "miou_mean": 0.784526,
+        "miou_std": 0.013768,
+        "per_image_mean_polyp_iou_mean": 0.674279,
+        "per_image_mean_polyp_iou_std": 0.010447,
+        "iou_zero_sum": 16
+      },
+      "th_050_pooled_oof": {
+        "polyp_iou": 0.659871,
+        "polyp_precision": 0.778214,
+        "polyp_recall": 0.812707,
+        "background_iou": 0.908899,
+        "miou": 0.784385,
+        "per_image_mean_polyp_iou": 0.674279,
+        "per_image_iou_zero_count": 16
+      },
+      "nested_calibrated_fold_agg": {
+        "polyp_iou_mean": 0.662528,
+        "polyp_iou_std": 0.021419,
+        "polyp_precision_mean": 0.798539,
+        "polyp_precision_std": 0.016962,
+        "polyp_recall_mean": 0.79524,
+        "polyp_recall_std": 0.016539,
+        "miou_mean": 0.787335,
+        "miou_std": 0.014199,
+        "per_image_mean_polyp_iou_mean": 0.675089,
+        "per_image_mean_polyp_iou_std": 0.009462,
+        "iou_zero_sum": 17
+      },
+      "nested_calibrated_pooled_oof": {
+        "polyp_iou": 0.662231,
+        "polyp_precision": 0.798396,
+        "polyp_recall": 0.795206,
+        "background_iou": 0.912129,
+        "miou": 0.78718,
+        "per_image_mean_polyp_iou": 0.675089,
+        "per_image_iou_zero_count": 17
+      },
+      "chosen_thresholds_per_fold": [
+        0.58,
+        0.58,
+        0.58,
+        0.58,
+        0.58
+      ],
+      "global_5fold_oof_optimal_th": 0.58,
+      "global_5fold_oof_optimal_iou": 0.662231,
+      "per_fold_calibrated": [
+        {
+          "polyp_iou": 0.670878,
+          "polyp_precision": 0.810594,
+          "polyp_recall": 0.795595,
+          "background_iou": 0.915619,
+          "miou": 0.793249,
+          "per_image_mean_polyp_iou": 0.663614,
+          "per_image_iou_zero_count": 3,
+          "calibrated_threshold": 0.58,
+          "inner_4fold_iou": 0.660108
+        },
+        {
+          "polyp_iou": 0.665911,
+          "polyp_precision": 0.8066,
+          "polyp_recall": 0.792436,
+          "background_iou": 0.915073,
+          "miou": 0.790492,
+          "per_image_mean_polyp_iou": 0.678818,
+          "per_image_iou_zero_count": 3,
+          "calibrated_threshold": 0.58,
+          "inner_4fold_iou": 0.661334
+        },
+        {
+          "polyp_iou": 0.627946,
+          "polyp_precision": 0.769263,
+          "polyp_recall": 0.773665,
+          "background_iou": 0.900404,
+          "miou": 0.764175,
+          "per_image_mean_polyp_iou": 0.679294,
+          "per_image_iou_zero_count": 3,
+          "calibrated_threshold": 0.58,
+          "inner_4fold_iou": 0.671155
+        },
+        {
+          "polyp_iou": 0.686138,
+          "polyp_precision": 0.807671,
+          "polyp_recall": 0.820139,
+          "background_iou": 0.918487,
+          "miou": 0.802312,
+          "per_image_mean_polyp_iou": 0.686569,
+          "per_image_iou_zero_count": 2,
+          "calibrated_threshold": 0.58,
+          "inner_4fold_iou": 0.656304
+        },
+        {
+          "polyp_iou": 0.661766,
+          "polyp_precision": 0.798568,
+          "polyp_recall": 0.794365,
+          "background_iou": 0.911128,
+          "miou": 0.786447,
+          "per_image_mean_polyp_iou": 0.667148,
+          "per_image_iou_zero_count": 6,
+          "calibrated_threshold": 0.58,
+          "inner_4fold_iou": 0.662348
+        }
+      ]
+    },
+    "probs_rotflip_spatial": {
+      "th_050_fold_agg": {
+        "polyp_iou_mean": 0.667661,
+        "polyp_iou_std": 0.022701,
+        "polyp_precision_mean": 0.785435,
+        "polyp_precision_std": 0.01748,
+        "polyp_recall_mean": 0.816308,
+        "polyp_recall_std": 0.017425,
+        "miou_mean": 0.789554,
+        "miou_std": 0.015119,
+        "per_image_mean_polyp_iou_mean": 0.678209,
+        "per_image_mean_polyp_iou_std": 0.012839,
+        "iou_zero_sum": 13
+      },
+      "th_050_pooled_oof": {
+        "polyp_iou": 0.667322,
+        "polyp_precision": 0.785259,
+        "polyp_recall": 0.816285,
+        "background_iou": 0.911433,
+        "miou": 0.789377,
+        "per_image_mean_polyp_iou": 0.678209,
+        "per_image_iou_zero_count": 13
+      },
+      "nested_calibrated_fold_agg": {
+        "polyp_iou_mean": 0.669387,
+        "polyp_iou_std": 0.024018,
+        "polyp_precision_mean": 0.807123,
+        "polyp_precision_std": 0.018191,
+        "polyp_recall_mean": 0.796524,
+        "polyp_recall_std": 0.018133,
+        "miou_mean": 0.792007,
+        "miou_std": 0.015806,
+        "per_image_mean_polyp_iou_mean": 0.678509,
+        "per_image_mean_polyp_iou_std": 0.013096,
+        "iou_zero_sum": 14
+      },
+      "nested_calibrated_pooled_oof": {
+        "polyp_iou": 0.669031,
+        "polyp_precision": 0.806973,
+        "polyp_recall": 0.796496,
+        "background_iou": 0.914612,
+        "miou": 0.791821,
+        "per_image_mean_polyp_iou": 0.678509,
+        "per_image_iou_zero_count": 14
+      },
+      "chosen_thresholds_per_fold": [
+        0.57,
+        0.57,
+        0.57,
+        0.57,
+        0.57
+      ],
+      "global_5fold_oof_optimal_th": 0.57,
+      "global_5fold_oof_optimal_iou": 0.669031,
+      "per_fold_calibrated": [
+        {
+          "polyp_iou": 0.68006,
+          "polyp_precision": 0.815933,
+          "polyp_recall": 0.803298,
+          "background_iou": 0.918161,
+          "miou": 0.799111,
+          "per_image_mean_polyp_iou": 0.665398,
+          "per_image_iou_zero_count": 2,
+          "calibrated_threshold": 0.57,
+          "inner_4fold_iou": 0.666307
+        },
+        {
+          "polyp_iou": 0.669886,
+          "polyp_precision": 0.817272,
+          "polyp_recall": 0.787893,
+          "background_iou": 0.917141,
+          "miou": 0.793513,
+          "per_image_mean_polyp_iou": 0.678214,
+          "per_image_iou_zero_count": 2,
+          "calibrated_threshold": 0.57,
+          "inner_4fold_iou": 0.668823
+        },
+        {
+          "polyp_iou": 0.636638,
+          "polyp_precision": 0.781091,
+          "polyp_recall": 0.774899,
+          "background_iou": 0.90388,
+          "miou": 0.770259,
+          "per_image_mean_polyp_iou": 0.679927,
+          "per_image_iou_zero_count": 3,
+          "calibrated_threshold": 0.57,
+          "inner_4fold_iou": 0.677425
+        },
+        {
+          "polyp_iou": 0.701247,
+          "polyp_precision": 0.825497,
+          "polyp_recall": 0.82329,
+          "background_iou": 0.923739,
+          "miou": 0.812493,
+          "per_image_mean_polyp_iou": 0.699339,
+          "per_image_iou_zero_count": 4,
+          "calibrated_threshold": 0.57,
+          "inner_4fold_iou": 0.661137
+        },
+        {
+          "polyp_iou": 0.659102,
+          "polyp_precision": 0.795823,
+          "polyp_recall": 0.793239,
+          "background_iou": 0.910216,
+          "miou": 0.784659,
+          "per_image_mean_polyp_iou": 0.669667,
+          "per_image_iou_zero_count": 3,
+          "calibrated_threshold": 0.57,
+          "inner_4fold_iou": 0.671575
+        }
+      ]
+    },
+    "probs_hybrid_rf": {
+      "th_050_fold_agg": {
+        "polyp_iou_mean": 0.672097,
+        "polyp_iou_std": 0.021805,
+        "polyp_precision_mean": 0.790894,
+        "polyp_precision_std": 0.017147,
+        "polyp_recall_mean": 0.817068,
+        "polyp_recall_std": 0.016452,
+        "miou_mean": 0.792607,
+        "miou_std": 0.014531,
+        "per_image_mean_polyp_iou_mean": 0.686076,
+        "per_image_mean_polyp_iou_std": 0.010186,
+        "iou_zero_sum": 17
+      },
+      "th_050_pooled_oof": {
+        "polyp_iou": 0.671777,
+        "polyp_precision": 0.790722,
+        "polyp_recall": 0.817046,
+        "background_iou": 0.913103,
+        "miou": 0.79244,
+        "per_image_mean_polyp_iou": 0.686076,
+        "per_image_iou_zero_count": 17
+      },
+      "nested_calibrated_fold_agg": {
+        "polyp_iou_mean": 0.673437,
+        "polyp_iou_std": 0.022452,
+        "polyp_precision_mean": 0.805686,
+        "polyp_precision_std": 0.017555,
+        "polyp_recall_mean": 0.803778,
+        "polyp_recall_std": 0.017799,
+        "miou_mean": 0.794367,
+        "miou_std": 0.014813,
+        "per_image_mean_polyp_iou_mean": 0.68652,
+        "per_image_mean_polyp_iou_std": 0.00989,
+        "iou_zero_sum": 18
+      },
+      "nested_calibrated_pooled_oof": {
+        "polyp_iou": 0.673125,
+        "polyp_precision": 0.80551,
+        "polyp_recall": 0.803756,
+        "background_iou": 0.915283,
+        "miou": 0.794204,
+        "per_image_mean_polyp_iou": 0.68652,
+        "per_image_iou_zero_count": 18
+      },
+      "chosen_thresholds_per_fold": [
+        0.55,
+        0.55,
+        0.55,
+        0.54,
+        0.55
+      ],
+      "global_5fold_oof_optimal_th": 0.55,
+      "global_5fold_oof_optimal_iou": 0.673219,
+      "per_fold_calibrated": [
+        {
+          "polyp_iou": 0.684716,
+          "polyp_precision": 0.818087,
+          "polyp_recall": 0.807692,
+          "background_iou": 0.919386,
+          "miou": 0.802051,
+          "per_image_mean_polyp_iou": 0.675802,
+          "per_image_iou_zero_count": 3,
+          "calibrated_threshold": 0.55,
+          "inner_4fold_iou": 0.670393
+        },
+        {
+          "polyp_iou": 0.675402,
+          "polyp_precision": 0.817156,
+          "polyp_recall": 0.795643,
+          "background_iou": 0.91826,
+          "miou": 0.796831,
+          "per_image_mean_polyp_iou": 0.687758,
+          "per_image_iou_zero_count": 2,
+          "calibrated_threshold": 0.55,
+          "inner_4fold_iou": 0.67269
+        },
+        {
+          "polyp_iou": 0.638172,
+          "polyp_precision": 0.776728,
+          "polyp_recall": 0.78154,
+          "background_iou": 0.903558,
+          "miou": 0.770865,
+          "per_image_mean_polyp_iou": 0.689203,
+          "per_image_iou_zero_count": 4,
+          "calibrated_threshold": 0.55,
+          "inner_4fold_iou": 0.682345
+        },
+        {
+          "polyp_iou": 0.698576,
+          "polyp_precision": 0.815154,
+          "polyp_recall": 0.830068,
+          "background_iou": 0.922012,
+          "miou": 0.810294,
+          "per_image_mean_polyp_iou": 0.700977,
+          "per_image_iou_zero_count": 3,
+          "calibrated_threshold": 0.54,
+          "inner_4fold_iou": 0.666835
+        },
+        {
+          "polyp_iou": 0.67032,
+          "polyp_precision": 0.801305,
+          "polyp_recall": 0.803949,
+          "background_iou": 0.913267,
+          "miou": 0.791794,
+          "per_image_mean_polyp_iou": 0.67886,
+          "per_image_iou_zero_count": 6,
+          "calibrated_threshold": 0.55,
+          "inner_4fold_iou": 0.673957
+        }
+      ]
+    }
+  },
+  "cvc_zeroshot": {
+    "kvasir_oof_thresholds": {
+      "dihedral8": 0.58,
+      "hybrid_rf": 0.55
+    },
+    "per_fold_summary": {
+      "k1_th050_mean": 0.422768,
+      "k1_th050_std": 0.017718,
+      "dihedral8_th050_mean": 0.432276,
+      "dihedral8_th050_std": 0.014679,
+      "hybrid_rf_th050_mean": 0.4455,
+      "hybrid_rf_th050_std": 0.014033,
+      "hybrid_rf_th055_mean": 0.45102,
+      "hybrid_rf_th055_std": 0.014739
+    },
+    "ensemble_k1_th050": {
+      "polyp_iou": 0.457898,
+      "polyp_precision": 0.586845,
+      "polyp_recall": 0.675737,
+      "background_iou": 0.89588,
+      "miou": 0.676889,
+      "per_image_mean_polyp_iou": 0.460889,
+      "per_image_iou_zero_count": 50
+    },
+    "ensemble_dihedral8_th050": {
+      "polyp_iou": 0.46136,
+      "polyp_precision": 0.590285,
+      "polyp_recall": 0.678698,
+      "background_iou": 0.896832,
+      "miou": 0.679096,
+      "per_image_mean_polyp_iou": 0.466338,
+      "per_image_iou_zero_count": 52
+    },
+    "ensemble_dihedral8_kvasir_cal_th": {
+      "polyp_iou": 0.468188,
+      "polyp_precision": 0.635316,
+      "polyp_recall": 0.640256,
+      "background_iou": 0.905782,
+      "miou": 0.686985,
+      "per_image_mean_polyp_iou": 0.465579,
+      "per_image_iou_zero_count": 59
+    },
+    "ensemble_rotflip_spatial_th050": {
+      "polyp_iou": 0.4726,
+      "polyp_precision": 0.6064,
+      "polyp_recall": 0.6818,
+      "per_image_mean_polyp_iou": 0.4742,
+      "per_image_iou_zero_count": 41
+    },
+    "ensemble_hybrid_rf_th050": {
+      "polyp_iou": 0.472,
+      "polyp_precision": 0.6054,
+      "polyp_recall": 0.6816,
+      "per_image_mean_polyp_iou": 0.4755,
+      "per_image_iou_zero_count": 50
+    },
+    "ensemble_hybrid_rf_kvasir_cal_th": {
+      "threshold": 0.55,
+      "polyp_iou": 0.4765,
+      "polyp_precision": 0.6362,
+      "polyp_recall": 0.655,
+      "per_image_mean_polyp_iou": 0.4755,
+      "per_image_iou_zero_count": 52
+    },
+    "ensemble_dihedral8_th050_size_stratified": {
+      "2-31": {
+        "count": 77,
+        "mean_iou": 0.1329,
+        "iou_ge_050_pct": 6.49,
+        "recall_le_010_pct": 27.27
+      },
+      "32-63": {
+        "count": 154,
+        "mean_iou": 0.3752,
+        "iou_ge_050_pct": 35.06,
+        "recall_le_010_pct": 16.88
+      },
+      "64-127": {
+        "count": 161,
+        "mean_iou": 0.5499,
+        "iou_ge_050_pct": 57.76,
+        "recall_le_010_pct": 4.97
+      },
+      "128+": {
+        "count": 220,
+        "mean_iou": 0.5857,
+        "iou_ge_050_pct": 60.91,
+        "recall_le_010_pct": 6.82
+      }
+    },
+    "ensemble_dihedral8_kvasir_cal_th_size_stratified": {
+      "2-31": {
+        "count": 77,
+        "mean_iou": 0.1483,
+        "iou_ge_050_pct": 7.79,
+        "recall_le_010_pct": 27.27
+      },
+      "32-63": {
+        "count": 154,
+        "mean_iou": 0.3869,
+        "iou_ge_050_pct": 37.66,
+        "recall_le_010_pct": 18.18
+      },
+      "64-127": {
+        "count": 161,
+        "mean_iou": 0.5536,
+        "iou_ge_050_pct": 57.76,
+        "recall_le_010_pct": 9.32
+      },
+      "128+": {
+        "count": 220,
+        "mean_iou": 0.5673,
+        "iou_ge_050_pct": 55.0,
+        "recall_le_010_pct": 10.45
+      }
+    },
+    "per_fold_k1_dih8": [
+      {
+        "fold": 0,
+        "k1_th050": {
+          "polyp_iou": 0.427754,
+          "polyp_precision": 0.535647,
+          "polyp_recall": 0.679859,
+          "background_iou": 0.881564,
+          "miou": 0.654659,
+          "per_image_mean_polyp_iou": 0.431525,
+          "per_image_iou_zero_count": 47
+        },
+        "dihedral8_th050": {
+          "polyp_iou": 0.434877,
+          "polyp_precision": 0.551364,
+          "polyp_recall": 0.673029,
+          "background_iou": 0.886211,
+          "miou": 0.660544,
+          "per_image_mean_polyp_iou": 0.441232,
+          "per_image_iou_zero_count": 50
+        }
+      },
+      {
+        "fold": 1,
+        "k1_th050": {
+          "polyp_iou": 0.440131,
+          "polyp_precision": 0.553871,
+          "polyp_recall": 0.681859,
+          "background_iou": 0.887023,
+          "miou": 0.663577,
+          "per_image_mean_polyp_iou": 0.437375,
+          "per_image_iou_zero_count": 43
+        },
+        "dihedral8_th050": {
+          "polyp_iou": 0.442687,
+          "polyp_precision": 0.561329,
+          "polyp_recall": 0.676844,
+          "background_iou": 0.889083,
+          "miou": 0.665885,
+          "per_image_mean_polyp_iou": 0.44159,
+          "per_image_iou_zero_count": 44
+        }
+      },
+      {
+        "fold": 2,
+        "k1_th050": {
+          "polyp_iou": 0.437676,
+          "polyp_precision": 0.537839,
+          "polyp_recall": 0.701507,
+          "background_iou": 0.882302,
+          "miou": 0.659989,
+          "per_image_mean_polyp_iou": 0.445732,
+          "per_image_iou_zero_count": 56
+        },
+        "dihedral8_th050": {
+          "polyp_iou": 0.448904,
+          "polyp_precision": 0.553558,
+          "polyp_recall": 0.703655,
+          "background_iou": 0.887161,
+          "miou": 0.668033,
+          "per_image_mean_polyp_iou": 0.454082,
+          "per_image_iou_zero_count": 50
+        }
+      },
+      {
+        "fold": 3,
+        "k1_th050": {
+          "polyp_iou": 0.401578,
+          "polyp_precision": 0.525531,
+          "polyp_recall": 0.629985,
+          "background_iou": 0.87854,
+          "miou": 0.640059,
+          "per_image_mean_polyp_iou": 0.414953,
+          "per_image_iou_zero_count": 62
+        },
+        "dihedral8_th050": {
+          "polyp_iou": 0.413523,
+          "polyp_precision": 0.543165,
+          "polyp_recall": 0.63404,
+          "background_iou": 0.883597,
+          "miou": 0.64856,
+          "per_image_mean_polyp_iou": 0.424439,
+          "per_image_iou_zero_count": 58
+        }
+      },
+      {
+        "fold": 4,
+        "k1_th050": {
+          "polyp_iou": 0.406701,
+          "polyp_precision": 0.497748,
+          "polyp_recall": 0.689769,
+          "background_iou": 0.868798,
+          "miou": 0.637749,
+          "per_image_mean_polyp_iou": 0.433301,
+          "per_image_iou_zero_count": 40
+        },
+        "dihedral8_th050": {
+          "polyp_iou": 0.421389,
+          "polyp_precision": 0.516782,
+          "polyp_recall": 0.695385,
+          "background_iou": 0.87541,
+          "miou": 0.648399,
+          "per_image_mean_polyp_iou": 0.446156,
+          "per_image_iou_zero_count": 41
+        }
+      }
+    ],
+    "per_fold_hybrid_rf_task643": {
+      "th_050": [
+        0.4497,
+        0.4563,
+        0.4596,
+        0.427,
+        0.4349
+      ],
+      "th_055": [
+        0.4539,
+        0.4623,
+        0.4667,
+        0.4315,
+        0.4407
+      ]
+    }
+  }
+}

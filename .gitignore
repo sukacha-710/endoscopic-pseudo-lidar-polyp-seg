@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Large model weights, datasets & binary dumps (exceed GitHub 100 MB limit)
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.npy
+*.ply
+*.zip
+*.tar.gz
+dataset/
+datasets/
+runs/
+cv_runs/
+stage2_cv_runs/
+etis_depth_v1_npy/
+papers/*.pdf
+papers/pages/
